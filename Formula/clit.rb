@@ -28,7 +28,7 @@ class Clit < Formula
   end
 
   def install
-    bin.install Dir["*/clit"].first
+    bin.install "clit"
   end
 
   test do
