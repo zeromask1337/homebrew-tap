@@ -1,7 +1,6 @@
 class Clit < Formula
   desc "Agent-first Telegram CLI for terminals and coding agents"
   homepage "https://github.com/zeromask1337/clit"
-  version "1.0.1"
   license :cannot_represent
 
   on_macos do
