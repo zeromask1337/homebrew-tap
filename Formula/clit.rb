@@ -1,25 +1,25 @@
 class Clit < Formula
   desc "Agent-first Telegram CLI for terminals and coding agents"
   homepage "https://github.com/zeromask-labs/clit"
-  version "2.1.0"
+  version "2.1.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/zeromask-labs/clit/releases/download/v2.1.0/clit_v2.1.0_darwin_arm64.tar.gz"
-      sha256 "81057e3cd2cab9a889e8829453fddf80d04281fc64c8d5c23b30a37f5ab3cd17"
+      url "https://github.com/zeromask-labs/clit/releases/download/v2.1.1/clit_v2.1.1_darwin_arm64.tar.gz"
+      sha256 "6c46fd27606ae9f031948a58faccd75c13fe681861fafdb98fc66378335845a2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zeromask-labs/clit/releases/download/v2.1.0/clit_v2.1.0_linux_arm64.tar.gz"
-      sha256 "8aaa05bf1edcc7788cd56ff25a9a5434f1550c478d7d32b38407b7660e5fafff"
+      url "https://github.com/zeromask-labs/clit/releases/download/v2.1.1/clit_v2.1.1_linux_arm64.tar.gz"
+      sha256 "83361295bd84d7a27e280a66222e07babb3bc623d55f8f5915f020c662ad9ba2"
     end
 
     on_intel do
-      url "https://github.com/zeromask-labs/clit/releases/download/v2.1.0/clit_v2.1.0_linux_amd64.tar.gz"
-      sha256 "90a9550519f6669f9c7b9fb238a16cc7840c7f12db27fd5b3080ad9f86ee7f6b"
+      url "https://github.com/zeromask-labs/clit/releases/download/v2.1.1/clit_v2.1.1_linux_amd64.tar.gz"
+      sha256 "f07dfd4a800235d17fa65a2caafda24f981cc4111eb7c19db4783665633a48b6"
     end
   end
 
